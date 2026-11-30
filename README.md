@@ -1,10 +1,10 @@
 # Google Drive: update a file status and download the record
 
-The [Google Drive integration](https://noca.ai/integrations/google-drive/) connects Noca to Google Drive files. This demo is a public page with three fictional files. It does not sign in to a live Google Drive account.
+The [Google Drive integration](https://noca.ai/integrations/google-drive/) connects Noca to Google Drive files. This demo is a public page that resembles the product, using mock data. It does not sign in to a live account.
 
 ## What the demo does
 
-The list has three fictional files for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Each has a status. Changing a status downloads an updated record.
+The page is laid out like the product and filled with mock records for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC. Changing a status downloads an updated record.
 
 There is no public Noca URL yet. Add it to `demo_url` when the published view link loads without a sign-in.
 
@@ -26,7 +26,7 @@ flowchart LR
 ## The exact prompt
 
 ```text
-Create a public page that shows a Google Drive file list. Prefill three fictional files for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, each with a status. Changing a status downloads an updated record. Do not connect a live Google Drive account. No login.
+Create a public page that looks like a Google Drive folder named Vendor files. Show three files for Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC, with name, owner, and modified date. Changing a file status downloads the file record. Do not connect a live Google Drive account. No login.
 ```
 
 ## How it works
