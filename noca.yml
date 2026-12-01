@@ -5,7 +5,7 @@ pages: https://diom-noca.github.io/google-drive-demo/
 one_liner: A prompt builds a public page with three Google Drive files, and a download when a status changes.
 product: Google Drive Integration
 product_url: https://noca.ai/integrations/google-drive/
-demo_url:
+demo_url: https://app.noca.ai/s/yyC22WW
 signup_url: https://app.noca.ai/signup
 signup_utm: utm_source=github&utm_medium=referral&utm_campaign=google-drive-demo
 pages_signup_utm: utm_source=github_pages&utm_medium=referral&utm_campaign=google-drive-demo
@@ -37,7 +37,7 @@ related:
     url: https://noca.ai/compare/noca-vs-zapier/
 faqs:
   - q: Where is the live demo?
-    a: A public view URL is added here after the file page is published in Noca. Until then, the prompt in demo/prompt.md is the demo.
+    a: Open the live Noca page at https://app.noca.ai/s/yyC22WW. It shows fictional files and does not connect to a live Google Drive account.
   - q: Does this demo connect to a live Google Drive account?
     a: No. It uses three fictional files so the demo does not need a paid Google Drive account. Harbor Analytics GmbH, Northwind Retail Inc., and Lumen Freight LLC are not real customers.
   - q: What should happen when a status changes?
